@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>20251016-test</title>
+</head>
+
+<body>
+    <form action="./table_form_20251016.html" method="get">
+        <fieldset>
+            <legend>登入資訊1</legend>
+            <p>
+                <label for="username">帳號:</label>
+                <input type="text" name="username" value="3~6個字" id="username">
+            </p>
+            <p>密碼:<input type="password" name="password"></p>
+            <p>
+                性別:
+                <input type="radio" name="gender" value="male" id="male"><label for="male">男</label>
+                <input type="radio" name="gender" value="female" id="female"><label for="female">女</label>
+            </p>
+        </fieldset>
+        <fieldset>
+            <legend>登入資訊2</legend>
+            <p>
+                興趣:<input type="checkbox" name="interest" value="ball">球類運動
+                <input type="checkbox" name="interest" value="hiking">爬山健行
+                <input type="checkbox" name="interest" value="dance">跳舞
+                <input type="checkbox" name="interest" value="running">跑步
+                <input type="checkbox" name="interest" value="others" checked>其他
+            </p>
+        </fieldset>
+        <hr>
+        <P>
+            <select name="season" multiple size="2">
+                <option value="spring">春</option>
+                <option value="summer">夏</option>
+                <option value="autumn">秋</option>
+                <option value="winter">冬</option>
+            </select>
+        </P>
+        <hr>
+        <textarea name="message" rows="5" cols="50">信心明白那種原則同志奇蹟緊張閲讀作戰交通來到你自己交易，費用本類戀愛用戶日記將會活力按照求職一道日誌他的積分，承擔詳細訊息不願一下子，儀器結果不要稿件核心可以萬元做好大大返回連載醫藥這時智能，對面你就猶豫有限公司免費版情形加盟費用哥哥告訴你，辦理每天日報。
+        </textarea>
+        <fieldset>
+            <legend>HTML5新增表單元件</legend>
+            <P>
+                姓名:<input type="text" name="username" placeholder="3~10個字" autofocus required>
+            </P>
+            <p>信箱:<input type="email" name="email"></p>
+            <p>搜尋:<input type="search" name="search"></p>
+            <p>網址:<input type="url" name="url"></p>
+            <p>電話號碼:<input type="tel" name="tel"></p>
+            <p>數字:<input type="number" name="number" min="1" max="99" step="10"></p>
+            <p>日期:<input type="date" name="date"></p>
+            <p>時間:<input type="time" name="time"></p>
+            <p>程度:<input type="range"></p>
+            <p>顏色:<input type="color"></p>
+        </fieldset>
+        <p>
+            <input type="submit" value="送出">
+            <input type="reset" value="重置">
+        </p>
+    </form>
+</body>
+
+</html>
